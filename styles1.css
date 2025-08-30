@@ -1,0 +1,156 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&display=swap');
+/* Reset & Fonts */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family:  "Libertinus Sans", sans-serif;
+  line-height: 1.8;
+  color: black;
+  background-color: #fff;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 10px;
+  font-weight:600;
+  color: #8B3E3E;
+  font-size: 28px;
+}
+
+/* Hero Section*/
+.hero {
+  background:url(images/steambackground.png) center center/cover;
+  height: 150vh;
+  color: #006D77;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 10px;
+  position: relative;
+  
+}
+
+.hero-content {
+  position: absolute;
+    z-index: 1;
+}
+
+.hero h1 {
+  font-size: 48px;
+
+}
+
+.hero p {
+  font-size: 20px;
+  font-weight: bold;
+  font-style: italic;
+  color:#4A4A4A;
+  margin-bottom:15px;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.15);
+}
+
+.buy-button{
+  background:#FF6B3B;
+  color: white;
+  padding:10px 30px;
+  border: none;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  font-size: 20px;
+
+}
+
+.buy-button:hover {
+  background: #e85c2f;
+}
+
+/* Features */
+.features {
+  padding: 60px 20px;
+  background-color: #f8f8f8;
+}
+
+.feature-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.feature {
+  width: 250px;
+  text-align: center;
+}
+
+/* Testimonials */
+.testimonials {
+  padding: 60px 20px;
+  background-color: #fff;
+}
+
+.testimonial-box {
+  max-width: 800px;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+}
+
+.testimonial {
+  background-color: #f3f3f3;
+  padding: 20px;
+  border-radius: 10px;
+  width: 350px;
+}
+
+.testimonial p {
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+/* Pricing */
+.pricing {
+  padding: 60px 20px;
+  background-color: #f8f8f8;
+  text-align: center;
+}
+
+.price-box {
+  background-color: #fff;
+  padding: 30px;
+  max-width: 500px;
+  margin: auto;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(192, 188, 188, 0.1);
+}
+
+.price-box .price {
+  font-size: 50px;
+  color: #ff6347;
+  margin: 20px 0;
+}
+
+.price-box ul {
+  list-style:square;
+  padding: 0;
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #333;
+  color: white;
+}
